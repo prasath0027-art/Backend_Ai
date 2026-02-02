@@ -1,0 +1,312 @@
+{
+    "managerinfinitechx@gmail.com": [
+        {
+            "id": "1770005053769",
+            "title": "Show network information",
+            "messages": [
+                {
+                    "from": "bot",
+                    "text": "Welcome"
+                },
+                {
+                    "from": "bot",
+                    "text": "Successfully connected to **bharath**!",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                },
+                {
+                    "from": "user",
+                    "text": "Show network information"
+                },
+                {
+                    "from": "bot",
+                    "text": "Running network diagnostics...\n\nInternet Connectivity: Available\n\nNetwork Configuration:\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 2:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv4 Address. . . . . . . . . . . : 192.168.1.10\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1\n",
+                    "automation": true,
+                    "status": {
+                        "success": true,
+                        "title": "Network diagnosis complete",
+                        "subtext": "Connectivity and configuration have been analyzed."
+                    },
+                    "log": "\nPinging 8.8.8.8 with 32 bytes of data:\nReply from 8.8.8.8: bytes=32 time=19ms TTL=118\n\nPing statistics for 8.8.8.8:\n    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 19ms, Maximum = 19ms, Average = 19ms\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : domain.name\n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 10:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv6 Address. . . . . . . . . . . : 2401:4900:1ce1:e417:9127:5281:2a46:c7a7\n   Temporary IPv6 Address. . . . . . : 2401:4900:1ce1:e417:5890:a323:5a0f:3d36\n   Link-local IPv6 Address . . . . . : fe80::10cd:4c2b:9733:83cc%4\n   IPv4 Address. . . . . . . . . . . : 192.168.1.42\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : fe80::6e4f:89ff:fef0:7ac9%4\n                                       192.168.1.1\n"
+                }
+            ],
+            "timestamp": "2026-02-02T04:04:24.460Z",
+            "pinned": false
+        },
+        {
+            "id": "1769775095051",
+            "title": "uninstall postman",
+            "messages": [
+                {
+                    "from": "bot",
+                    "text": "Welcome"
+                },
+                {
+                    "from": "bot",
+                    "text": "Successfully connected to **immanu**!",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                },
+                {
+                    "from": "user",
+                    "text": "uninstall postman"
+                },
+                {
+                    "from": "bot",
+                    "text": "Understood. I'll begin uninstalling Postman for you.",
+                    "automation": true,
+                    "status": {
+                        "success": true,
+                        "title": "Postman uninstalled successfully",
+                        "subtext": "Postman has been removed from your system."
+                    },
+                    "log": "- \n                                                                                                                        \n\n   - \n   \\ \n                                                                                                                        \nFound Postman x64 11.82.5 [Postman.Postman]\nStarting package uninstall...\n\n   - \n   \\ \n   | \n                                                                                                                        \nSuccessfully uninstalled"
+                }
+            ],
+            "timestamp": "2026-01-30T12:24:05.611Z",
+            "pinned": false
+        },
+        {
+            "id": "1769773442135",
+            "title": "Install Postman",
+            "messages": [
+                {
+                    "from": "bot",
+                    "text": "Welcome"
+                },
+                {
+                    "from": "bot",
+                    "text": "Successfully connected to **immanu**!",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                },
+                {
+                    "from": "user",
+                    "text": "Install Postman"
+                },
+                {
+                    "from": "bot",
+                    "text": "Checking if Postman is already installed on your system...",
+                    "automation": true,
+                    "status": null,
+                    "log": null,
+                    "entity": "Postman"
+                },
+                {
+                    "from": "bot",
+                    "text": "Service unavailable."
+                },
+                {
+                    "from": "user",
+                    "text": "Show network information"
+                },
+                {
+                    "from": "bot",
+                    "text": "Running network diagnostics...\n\nInternet Connectivity: Available\n\nNetwork Configuration:\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 2:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv4 Address. . . . . . . . . . . : 192.168.1.10\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1\n",
+                    "automation": true,
+                    "status": {
+                        "success": true,
+                        "title": "Network diagnosis complete",
+                        "subtext": "Connectivity and configuration have been analyzed."
+                    },
+                    "log": "\nPinging 8.8.8.8 with 32 bytes of data:\nReply from 8.8.8.8: bytes=32 time=23ms TTL=118\n\nPing statistics for 8.8.8.8:\n    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 23ms, Maximum = 23ms, Average = 23ms\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : domain.name\n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 2:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv6 Address. . . . . . . . . . . : 2401:4900:1ce3:bd8a:3ca1:2984:9b18:b7b5\n   Temporary IPv6 Address. . . . . . : 2401:4900:1ce3:bd8a:cc52:9094:25c5:7154\n   Link-local IPv6 Address . . . . . : fe80::5013:388:cf30:8c42%6\n   IPv4 Address. . . . . . . . . . . : 192.168.1.11\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : fe80::6e4f:89ff:fef0:7ac9%6\n                                       192.168.1.1\n"
+                }
+            ],
+            "timestamp": "2026-01-30T12:11:34.918Z",
+            "pinned": false
+        },
+        {
+            "id": "1769770038603",
+            "title": "Install VLC",
+            "messages": [
+                {
+                    "from": "bot",
+                    "text": "Welcome"
+                },
+                {
+                    "from": "bot",
+                    "text": "Successfully connected to **bharath**!",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                },
+                {
+                    "from": "user",
+                    "text": "Install VLC"
+                },
+                {
+                    "from": "bot",
+                    "text": "VLC installation check completed.",
+                    "automation": true,
+                    "status": {
+                        "success": true
+                    },
+                    "log": null,
+                    "entity": "VLC",
+                    "updateInfo": {
+                        "installed": "2.0.2",
+                        "available": "3.0.23"
+                    }
+                }
+            ],
+            "timestamp": "2026-01-30T11:44:02.049Z",
+            "pinned": false
+        },
+        {
+            "id": "1769769044699",
+            "title": "Show network information",
+            "messages": [
+                {
+                    "from": "bot",
+                    "text": "Welcome"
+                },
+                {
+                    "from": "bot",
+                    "text": "Successfully connected to **immanu**!",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                },
+                {
+                    "from": "user",
+                    "text": "Show network information"
+                },
+                {
+                    "from": "bot",
+                    "text": "Running network diagnostics...\n\nInternet Connectivity: Available\n\nNetwork Configuration:\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 2:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv4 Address. . . . . . . . . . . : 192.168.1.10\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1\n",
+                    "automation": true,
+                    "status": {
+                        "success": true,
+                        "title": "Network diagnosis complete",
+                        "subtext": "Connectivity and configuration have been analyzed."
+                    },
+                    "log": "\nPinging 8.8.8.8 with 32 bytes of data:\nReply from 8.8.8.8: bytes=32 time=24ms TTL=118\n\nPing statistics for 8.8.8.8:\n    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 24ms, Maximum = 24ms, Average = 24ms\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : domain.name\n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 2:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv6 Address. . . . . . . . . . . : 2401:4900:1ce3:bd8a:3ca1:2984:9b18:b7b5\n   Temporary IPv6 Address. . . . . . : 2401:4900:1ce3:bd8a:cc52:9094:25c5:7154\n   Link-local IPv6 Address . . . . . : fe80::5013:388:cf30:8c42%6\n   IPv4 Address. . . . . . . . . . . : 192.168.1.11\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : fe80::6e4f:89ff:fef0:7ac9%6\n                                       192.168.1.1\n"
+                },
+                {
+                    "from": "user",
+                    "text": "network details"
+                },
+                {
+                    "from": "bot",
+                    "text": "Running network diagnostics...\n\nInternet Connectivity: Available\n\nNetwork Configuration:\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 2:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv4 Address. . . . . . . . . . . : 192.168.1.10\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1\n",
+                    "automation": true,
+                    "status": {
+                        "success": true,
+                        "title": "Network diagnosis complete",
+                        "subtext": "Connectivity and configuration have been analyzed."
+                    },
+                    "log": "\nPinging 8.8.8.8 with 32 bytes of data:\nReply from 8.8.8.8: bytes=32 time=22ms TTL=118\n\nPing statistics for 8.8.8.8:\n    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 22ms, Maximum = 22ms, Average = 22ms\n\nWindows IP Configuration\n\n\nEthernet adapter Ethernet:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : domain.name\n\nWireless LAN adapter Local Area Connection* 1:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Local Area Connection* 2:\n\n   Media State . . . . . . . . . . . : Media disconnected\n   Connection-specific DNS Suffix  . : \n\nWireless LAN adapter Wi-Fi:\n\n   Connection-specific DNS Suffix  . : domain.name\n   IPv6 Address. . . . . . . . . . . : 2401:4900:1ce3:bd8a:3ca1:2984:9b18:b7b5\n   Temporary IPv6 Address. . . . . . : 2401:4900:1ce3:bd8a:cc52:9094:25c5:7154\n   Link-local IPv6 Address . . . . . : fe80::5013:388:cf30:8c42%6\n   IPv4 Address. . . . . . . . . . . : 192.168.1.11\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : fe80::6e4f:89ff:fef0:7ac9%6\n                                       192.168.1.1\n"
+                },
+                {
+                    "from": "user",
+                    "text": "Install Postman"
+                },
+                {
+                    "from": "bot",
+                    "text": "Postman is already installed and up to date.",
+                    "automation": true,
+                    "status": {
+                        "success": true
+                    },
+                    "log": "Postman is already installed (Version: 11.82.5).",
+                    "entity": "Postman"
+                },
+                {
+                    "from": "bot",
+                    "text": "Disconnected from **immanu**.",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                }
+            ],
+            "timestamp": "2026-01-30T10:47:18.538Z",
+            "pinned": false
+        },
+        {
+            "id": "1769768817687",
+            "title": "uninstall postman",
+            "messages": [
+                {
+                    "from": "bot",
+                    "text": "Welcome"
+                },
+                {
+                    "from": "bot",
+                    "text": "Successfully connected to **immanu**!",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                },
+                {
+                    "from": "user",
+                    "text": "uninstall postman"
+                },
+                {
+                    "from": "bot",
+                    "text": "Understood. I'll begin uninstalling Postman for you.",
+                    "automation": true,
+                    "status": {
+                        "success": true,
+                        "title": "Postman uninstalled successfully",
+                        "subtext": "Postman has been removed from your system."
+                    },
+                    "log": "- \n   \\ \n                                                                                                                        \n\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  1024 KB / 2.56 MB\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  2.00 MB / 2.56 MB\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^  2.56 MB / 2.56 MB\n                                                                                                                        \n\n  \u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  0%\n  \u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  0%\n  \u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  1%\n  \u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  2%\n  \u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  3%\n  \u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  4%\n  \u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  5%\n  \u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  6%\n  \u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  7%\n  \u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  8%\n  \u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  9%\n  \u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  10%\n  \u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  11%\n  \u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  12%\n  \u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  13%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  14%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  15%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  16%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  17%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  18%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  19%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  20%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  21%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  22%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  23%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  24%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  25%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  26%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  27%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  28%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  28%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  30%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  31%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  32%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  33%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  34%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  35%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  36%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  37%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  38%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  39%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  40%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  41%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  42%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  43%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  44%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  45%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  46%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  47%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  48%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  49%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  50%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  51%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  52%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  53%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  54%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  55%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  56%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  56%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  59%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  60%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  67%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  69%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'\u0192-'  81%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'  99%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-'  99%\n  \u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^\u0192-^  100%\n                                                                                                                        \n\n   - \n   \\ \n                                                                                                                        \nFound Postman x64 11.81.4 [Postman.Postman]\nStarting package uninstall...\n\n   - \n   \\ \n   | \n   / \n   - \n   \\ \n                                                                                                                        \nSuccessfully uninstalled"
+                }
+            ],
+            "timestamp": "2026-01-30T10:27:32.903Z",
+            "pinned": false
+        },
+        {
+            "id": "1769748419191",
+            "title": "hai",
+            "messages": [
+                {
+                    "from": "bot",
+                    "text": "Welcome"
+                },
+                {
+                    "from": "bot",
+                    "text": "Successfully connected to **bharath**!",
+                    "status": {
+                        "success": true
+                    },
+                    "automation": false
+                },
+                {
+                    "from": "user",
+                    "text": "hai"
+                },
+                {
+                    "from": "bot",
+                    "text": "Hey! Need some help with software or system checks?",
+                    "automation": false,
+                    "status": null,
+                    "log": null
+                },
+                {
+                    "from": "user",
+                    "text": "how r u"
+                },
+                {
+                    "from": "bot",
+                    "text": "I'm not quite sure about that. I can help with software,system health (RAM/CPU), or FAQs.",
+                    "automation": false,
+                    "status": null,
+                    "log": null
+                }
+            ],
+            "timestamp": "2026-01-30T04:47:08.107Z",
+            "pinned": false
+        }
+    ]
+}
